@@ -26,9 +26,13 @@ Official documentation, changelog, and issue tracker for the free Windows utilit
 
 ## Camera Tools & Guides
 
-- **FilmLutCam (for Android_based Sony A7 1st GEN)**: Real-time film LUT camera app — [goodkit.org/apps/filmlutcam](https://goodkit.org/apps/filmlutcam)
+- **FilmLutCam (for Android-based Sony A7, 1st generation)**: Real-time film LUT camera app that runs in-camera on PlayMemories-era Sony bodies — not a phone app — [goodkit.org/apps/filmlutcam](https://goodkit.org/apps/filmlutcam)
 - **Sony PMCA Guide & Tool**: Reinstall camera apps on PlayMemories-era Sony A7 / A6000 / NEX bodies — [goodkit.org/apps/sony-pmca](https://goodkit.org/apps/sony-pmca)
 - **Troubleshooting & How-To Guides**: [goodkit.org/guides](https://goodkit.org/guides)
+  - [Best free AirPrint server for Windows, compared](https://goodkit.org/guides/best-free-airprint-server-windows)
+  - [Redact screenshots before sharing](https://goodkit.org/guides/redact-screenshots-before-sharing)
+  - [Convert HEIC to JPG on Windows](https://goodkit.org/guides/heic-to-jpg-windows)
+  - [3D-print a custom pet tag or keychain for free](https://goodkit.org/guides/3d-print-custom-pet-tag-keychain-free)
 
 ---
 
