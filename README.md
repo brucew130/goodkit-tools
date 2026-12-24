@@ -26,7 +26,7 @@ Official documentation, changelog, and issue tracker for the free Windows utilit
 
 ## Camera Tools & Guides
 
-- **FilmLutCam (Android)**: Real-time film LUT camera app — [goodkit.org/apps/filmlutcam](https://goodkit.org/apps/filmlutcam)
+- **FilmLutCam (for Android_based Sony A7 1st GEN)**: Real-time film LUT camera app — [goodkit.org/apps/filmlutcam](https://goodkit.org/apps/filmlutcam)
 - **Sony PMCA Guide & Tool**: Reinstall camera apps on PlayMemories-era Sony A7 / A6000 / NEX bodies — [goodkit.org/apps/sony-pmca](https://goodkit.org/apps/sony-pmca)
 - **Troubleshooting & How-To Guides**: [goodkit.org/guides](https://goodkit.org/guides)
 
